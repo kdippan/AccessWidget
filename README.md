@@ -5,9 +5,9 @@
   <p>A free, open-source, zero-dependency accessibility widget for your website. Improve visibility, focus, and reading experience with a single line of code.</p>
   
   <p>
-    <a href="https://github.com/dippan/AccessWidget/issues"><img src="https://img.shields.io/github/issues/dippan/AccessWidget" alt="Issues"></a>
-    <a href="https://github.com/dippan/AccessWidget/stargazers"><img src="https://img.shields.io/github/stars/dippan/AccessWidget" alt="Stars"></a>
-    <a href="https://github.com/dippan/AccessWidget/blob/main/LICENSE"><img src="https://img.shields.io/github/license/dippan/AccessWidget" alt="License"></a>
+    <a href="https://github.com/kdippan/AccessWidget/issues"><img src="https://img.shields.io/github/issues/kdippan/AccessWidget" alt="Issues"></a>
+    <a href="https://github.com/kdippan/AccessWidget/stargazers"><img src="https://img.shields.io/github/stars/kdippan/AccessWidget" alt="Stars"></a>
+    <a href="https://github.com/kdippan/AccessWidget/blob/main/LICENSE"><img src="https://img.shields.io/github/license/kdippan/AccessWidget" alt="License"></a>
   </p>
 </div>
 
@@ -63,7 +63,7 @@ If you want to contribute or modify the widget yourself:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/dippan/AccessWidget.git
+   git clone https://github.com/kdippan/AccessWidget.git
    ```
 2. Open the directory:
    ```bash

@@ -33,5 +33,5 @@ You can customize the widget using `data-` attributes on the script tag:
 
 Created by Dippan Bhusal.
 - Website: https://dippan.com.np
-- GitHub: https://github.com/dippan
+- GitHub: https://github.com/kdippan
 - License: MIT License
