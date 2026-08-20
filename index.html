@@ -244,6 +244,9 @@
         <div class="container footer-content">
             <p>&copy; 2026 Dippan. Released under the MIT License.</p>
             <div class="footer-links">
+                <a href="docs.html">Documentation</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
                 <a href="https://github.com/kdippan/AccessWidget" target="_blank" rel="noopener">GitHub</a>
                 <a href="https://dippan.com.np" target="_blank" rel="noopener">Author</a>
             </div>
@@ -253,5 +256,17 @@
     <!-- Load the widget itself for the live demo -->
     <script src="accessibility.js" id="demo-script" data-color="#4f46e5" data-position="bottom-right" defer></script>
     <script src="landing.js" defer></script>
+    <script src="cookie-consent.js" defer></script>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-consent-banner" class="cookie-banner" style="display: none;">
+        <div class="cookie-content">
+            <p>We use cookies and Google Analytics to improve your experience on our site. (Note: The embedded widget itself uses NO tracking).</p>
+        </div>
+        <div class="cookie-actions">
+            <button id="cookie-accept" class="btn btn-primary">Accept</button>
+            <button id="cookie-decline" class="btn btn-secondary">Decline</button>
+        </div>
+    </div>
 </body>
 </html>
